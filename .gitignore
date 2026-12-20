@@ -1,0 +1,7 @@
+# See http://github.com/github/gitignore for entire api docs
+node_modules/
+.env
+*.db*
+dist/
+*.kdbx
+.github/modernize/.runtime/
