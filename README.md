@@ -133,3 +133,7 @@ Code0 was used as an AI development assistant to help build and verify this appl
 5. Building the frontend and checking task creation, editing, completion, filtering, deletion, and API statistics.
 
 AI-generated changes were reviewed and validated by building the frontend and exercising the running application.
+
+## Author
+
+Name: Saragadam Omkar Eswar
