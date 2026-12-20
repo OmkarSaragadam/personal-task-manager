@@ -81,6 +81,24 @@ Open [http://localhost:5173](http://localhost:5173). The API health check is ava
 3. Use the filter dropdown to show only completed or pending tasks.
 4. Edit a task and save it, or delete it to remove it from the list.
 
+## Screenshots
+
+### Dashboard and task summary
+
+![Task manager dashboard showing total, completed, and pending counts](screenshots/dashboard.png)
+
+### Task list with completed and pending statuses
+
+![Task list showing task descriptions, completion status, and actions](screenshots/task-list.png)
+
+### Adding a task
+
+![Add task form filled with a project submission task](screenshots/add-task-form.png)
+
+### Task after submission
+
+![Task list after adding the project submission task](screenshots/task-added.png)
+
 ## API endpoints
 
 | Method | Endpoint | Purpose |
